@@ -1,0 +1,20 @@
+.failure{  
+  border-radius:5px;
+  background-color: lightblue;
+  color:white;
+}
+.info{  
+  border-radius:5px;
+  background-color: lightgreen;
+  color:white;
+}
+.warning{  
+  border-radius:5px;
+  background-color: lightyellow;
+  color:black;
+}
+.success{  
+  border-radius:5px;
+  background-color: green;
+  color : white;
+}

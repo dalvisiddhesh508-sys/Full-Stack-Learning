@@ -1,0 +1,63 @@
+<html>
+  <html>
+    <head>
+      <link rel="stylesheet" href="style/style.css" />
+      <title>Registration Form</title>
+    </head>
+
+    <body>
+      <form id="container" onsubmit="submitHandler(event)">
+        <div class="row">
+          <div id="r1c1">
+            <label for="fname">Enter First Name</label>
+
+            <label for="lname">Enter Last Name</label>
+
+            <label for="email">Enter Email</label>
+
+            <label>Select Gender</label>
+
+            <label for="course">Select Your Subject</label>
+          </div>
+
+          <div id="r1c2">
+            <input type="text" id="fname" name="fname" placeholder="First name" />
+
+            <input type="text" id="lname"  name="lname" placeholder="Last name" />
+
+            <input type="email" id="email" name="email" placeholder="Email" />
+
+            <div class="gender" id="gen" >
+              <label>
+                <input type="radio" name="gender" value="male" />
+                Male
+              </label>
+
+              <label>
+                <input type="radio" name="gender" value="female" />
+                Female
+              </label>
+
+              <label>
+                <input type="radio" name="gender" value="other" />
+                Other
+              </label>
+            </div>
+
+            <select id="course" name="cource">
+              <option value="full-stack" name="full-stack">Full-stack</option>
+
+              <option value="backend" name="backend">Backend</option>
+
+              <option value="data-science" name="Data science">Data Science</option>
+            </select>
+          </div>
+          <button type="submit" class="submit-btn">Submit</button>
+        </div>
+      </form>
+<div class="display"> </div> 
+
+      <script src="script/script.js"></script>
+    </body>
+  </html>
+</html>

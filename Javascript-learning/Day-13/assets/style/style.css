@@ -1,0 +1,231 @@
+* {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  width: 100%;
+  height: 100%;
+  margin: 0;
+}
+
+body {
+  min-height: 100vh;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  background: #f4f7fb;
+
+  font-family: "Franklin Gothic Medium", "Arial Narrow", Arial, sans-serif;
+}
+
+#container {
+  width: 610px;
+  height: 340px;
+
+  border-radius: 20px;
+
+  overflow: hidden;
+
+  box-shadow: 0 15px 35px rgba(0, 0, 0, 0.3);
+}
+
+.row {
+  width: 100%;
+  height: 100%;
+
+  display: flex;
+
+  position: relative;
+}
+
+#r1c1 {
+  width: 50%;
+  height: 100%;
+
+  padding: 35px 25px;
+
+  display: grid;
+
+  grid-template-rows:
+    36px
+    36px
+    36px
+    36px
+    36px;
+
+  row-gap: 15px;
+
+  background: linear-gradient(135deg, #00e5e5, #00bfc9);
+}
+
+#r1c1 label {
+  height: 36px;
+
+  display: flex;
+  align-items: center;
+
+  font-size: 17px;
+  font-weight: bold;
+}
+
+#r1c2 {
+  width: 50%;
+  height: 100%;
+
+  padding: 35px 25px;
+
+  display: grid;
+
+  grid-template-rows:
+    36px
+    36px
+    36px
+    36px
+    36px;
+
+  row-gap: 15px;
+
+  background: linear-gradient(135deg, #ffe8ca, #ffd6a5);
+}
+
+#r1c2 input[type="text"],
+#r1c2 input[type="email"] {
+  width: 100%;
+  height: 36px;
+
+  padding: 7px 14px;
+
+  border: 1px solid #bbb;
+
+  border-radius: 9px;
+
+  background: white;
+
+  font-size: 16px;
+
+  outline: none;
+}
+
+.gender {
+  width: 100%;
+  height: 36px;
+
+  display: flex;
+
+  justify-content: center;
+  align-items: center;
+
+  gap: 10px;
+}
+
+.gender label {
+  display: flex;
+
+  align-items: center;
+
+  font-size: 16px;
+  font-weight: bold;
+
+  white-space: nowrap;
+}
+
+#r1c2 input[type="radio"] {
+  width: 18px;
+  height: 18px;
+
+  margin: 0 5px 0 0;
+
+  accent-color: #00a8b5;
+}
+
+#r1c2 select {
+  width: 100%;
+  height: 36px;
+
+  padding: 7px 10px;
+
+  border: 1px solid #bbb;
+
+  border-radius: 9px;
+
+  background: white;
+
+  font-size: 16px;
+
+  outline: none;
+}
+
+.submit-btn {
+  position: absolute;
+
+  bottom: 5px;
+
+  left: 50%;
+
+  transform: translateX(-50%);
+
+  width: 150px;
+  height: 40px;
+
+  border: none;
+
+  border-radius: 8px;
+
+  background: #00a8b5;
+
+  color: white;
+
+  font-size: 16px;
+
+  font-weight: bold;
+
+  cursor: pointer;
+
+  display: flex;
+
+  justify-content: center;
+  align-items: center;
+}
+
+.submit-btn:hover {
+  background: #008c98;
+  border:2px solid black;
+}
+
+#r1c2 input:focus,
+#r1c2 select:focus {
+  border:2px solid black;
+  background-color: rgb(205, 216, 255);
+  box-shadow: 0 0 0 3px rgba(0, 168, 181, 0.15);
+}
+
+#r1c2 input:hover,
+#r1c2 select:hover{
+  border:2px solid black;
+}
+
+.display {
+  display: none;
+  margin: 0;
+  padding: 20px;
+  width: 300px;
+  min-height: 260px;
+  background-color: aqua;
+  border: 2px solid black;
+  border-radius: 10px;
+  box-shadow: 4px 8px 8px rgba(0, 0, 0, 0.3);
+  text-align: left;
+  font-family: Arial, sans-serif;
+}
+
+.display h2 {
+  text-align: center;
+  color: #006666;
+}
+
+.display {
+  display: none;
+}

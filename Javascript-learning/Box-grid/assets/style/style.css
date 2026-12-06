@@ -1,0 +1,27 @@
+.row{
+  display: flex;
+}
+.col{
+  width: 20px;
+  height: 20px;
+  outline: 1px solid black;
+}
+
+#box1,#box2,#box3,#box4,#button{
+   padding: 32px;
+}
+#box1{
+  background-color: black;
+}
+#box2{
+  background-color: lightgreen;
+}
+#box3{
+  background-color: red;
+}
+#box4{
+  background-color: pink;
+}
+#button{
+  background-color: blanchedalmond;
+}

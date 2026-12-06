@@ -1,0 +1,14 @@
+.row{
+  display: flex;
+}
+.cell{
+  height:100px;
+  width: 100%;
+  border:black 2px solid;
+}
+#fill{
+      margin: 10px 20px ;
+      padding: 10px 20px;
+      background-color: yellow;
+      color: black;
+}

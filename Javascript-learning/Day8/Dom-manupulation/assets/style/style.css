@@ -1,0 +1,11 @@
+
+
+#box{
+  background-color: red;
+  width: 200px;
+  height: 200px;
+  display: flex;
+  content: justify;
+  align-items: center;
+  border:black 5px solid;
+}

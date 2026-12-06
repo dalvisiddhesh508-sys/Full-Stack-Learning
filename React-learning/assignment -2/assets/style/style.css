@@ -1,0 +1,115 @@
+#display {
+  display: flex;
+  flex-wrap: wrap;
+  background-color: rgb(29, 29, 27);
+}
+#name{
+  background-color: rgb(29, 29, 27);
+  color: white;
+}
+#email{
+  background-color: rgb(29, 29, 27);
+  color: white;
+}
+#sub{
+  background-color: rgb(29, 29, 27);
+  color: white;
+}
+#sub1{
+  background-color: rgb(29, 29, 27);
+  color: white;
+}
+#sub2{
+  background-color: rgb(29, 29, 27);
+  color: white;
+}
+
+button {
+  background-color: rgb(124, 227, 124);
+  color: black;
+  
+}
+
+#input {
+  display: flex;
+  flex-wrap: wrap;
+  background-color: rgb(29, 29, 27);
+}
+#display div {
+  border: 2px solid black;
+  padding: 10px;
+  margin: 10px;
+  background-color: rgb(160, 239, 207);
+  color: black;
+  font-family: "Courier New", Courier, monospace;
+}
+
+/* 
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+  }
+
+body {
+min-height: 100vh;
+background: #f2f4f7;
+display: flex;
+flex-direction: column;
+align-items: center;
+padding: 50px 20px;
+}
+
+/* Input Box */
+/* #input {
+width: 400px;
+background: white;
+padding: 25px;
+border-radius: 12px;
+box-shadow: 0 5px 20px rgba(0, 0, 0, 0.1);
+} */
+
+/* #input input {
+width: 100%;
+padding: 12px;
+margin-bottom: 12px;
+border: 1px solid #ccc;
+border-radius: 7px;
+outline: none;
+font-size: 15px;
+}
+
+#input input:focus {
+border-color: #4f46e5;
+} */
+
+/* Add Button */
+/* #input button {
+width: 100%;
+padding: 12px;
+border: none;
+border-radius: 7px;
+background: #4f46e5;
+color: white;
+font-size: 16px;
+cursor: pointer;
+}
+
+#input button:hover {
+background: #3730a3;
+} */
+
+/* Display Area */
+/* #display {
+width: 400px;
+margin-top: 25px;
+}
+
+#display > div {
+background: white;
+padding: 18px;
+margin-bottom: 15px;
+border-radius: 10px;
+box-shadow: 0 3px 12px rgba(0, 0, 0, 0.08);
+/* } */ 

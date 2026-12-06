@@ -1,0 +1,18 @@
+
+    <span [class]="`${badgeTypes()}`">{{badgeTypes()}}
+      
+    </span>
+    <span [class]="`${badgeDescription()}`">{{badgeDescription()}}</span>
+    @switch(badgeTypes()){
+        @case('success'){
+            <div>this is success</div>
+        }
+        @case('warning'){
+         <div>this is warning</div> 
+        }
+        @case('default'){
+           <div>this is default</div> 
+        }
+}    
+
+   

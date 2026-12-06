@@ -1,0 +1,3 @@
+function getPetName(){
+  return petName;
+};

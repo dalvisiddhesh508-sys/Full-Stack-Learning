@@ -1,0 +1,14 @@
+<h1>{{age()}}</h1>
+@if(age() > 17){
+  <div>Adult : {{age()}}</div>
+}@else{
+  <div>Minor : {{age()}}</div>
+}
+<button class="increase-age " (click)="increase()">increase</button>  
+<button class="decrease-age " (click)="decrease()">Decrease</button>
+<ul>
+  @for(animal of AnimalList() ; track $index){
+    <li>{{$index+1}} : {{animal}}</li>
+  }
+</ul>
+
